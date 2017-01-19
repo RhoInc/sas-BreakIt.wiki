@@ -6,7 +6,7 @@ The macro has five required input values
 * MarPct: The requested space, as a percentage of effective range, to be added above/below RANGES values. The default is 0.10 (10%).
 * MaxGap: Limits the macro in the number of gaps to be used. The default is 3, the maximum allowed in the program.
 
-
+___
 The macro call is as follows:
 ```
 %Breakit (Data=,
@@ -16,7 +16,7 @@ The macro call is as follows:
           MaxGap= 3);
 ```
 
-
+___
 The macro outputs will be determined entirely on the data and the user-defined percentage checks. If no gap meeting the criteria is found in the data, the macro will output the following variables:
 
 * OvMin: The overall minimum value from the dataset.
@@ -26,7 +26,7 @@ The macro outputs will be determined entirely on the data and the user-defined p
 * FigBy: The derived axis increment/by value.
 * FigText: Text string for XAXIS/YXAXIS statement. Will take the value VALUES=(&FigLow1 to &FigUp1 by &FigBy).
 
-
+___
 If at least one gap meets the criteria, the macro will output the following variables:
 
 * OvMin: The overall minimum value from the dataset.
