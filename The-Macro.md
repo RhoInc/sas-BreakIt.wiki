@@ -7,7 +7,6 @@ The macro has five required input values
 * MarPct: The requested space, as a percentage of effective range, to be added above/below RANGES values. The default is 0.10 (10%).
 * MaxGap: Limits the macro in the number of gaps to be used. The default is 3, the maximum allowed in the program.
 
-___
 The macro call is as follows:
 ```
 %Breakit (Data=,
